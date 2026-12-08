@@ -4,7 +4,7 @@ I welcome small, reproducible fixes, setup improvements and examples built with 
 
 1. Open an issue describing the behavior and affected macOS/Node/client versions. Report security issues privately.
 2. Fork the repository and use a focused branch.
-3. Install with `npm ci --ignore-scripts`, run `npm run prepare:dependencies`, then `npm run build:studio`.
+3. Install the search dependency with `brew install ripgrep`. Install Node dependencies with `npm ci --ignore-scripts`, run `npm run prepare:dependencies`, then `npm run build:studio`.
 4. Run `npm test` and `npm run test:direct`. For browser/UI changes, run the relevant optional acceptance test and describe its prerequisites.
 5. Submit a pull request describing the user-visible change and the checks actually completed.
 

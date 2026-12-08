@@ -136,6 +136,8 @@ That is the existing native identity. Retaining it preserves signing, Keychain a
 
 ## Development and contributing
 
+Install the search dependency with `brew install ripgrep` first (the full installer does this automatically).
+
 ```sh
 npm ci --ignore-scripts
 npm run prepare:dependencies
