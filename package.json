@@ -1,0 +1,56 @@
+{
+  "name": "macbridge-mcp",
+  "version": "2.1.0",
+  "description": "macOS MCP server for AI computer use: files, terminal, browser automation, native desktop control and remote Mac access.",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "test:gui": "node test/gui.mjs",
+    "test:browser": "node test/browser.mjs",
+    "test:direct": "node test-direct.mjs",
+    "build:native": "bash scripts/build-native.sh",
+    "install:agent": "node scripts/install.mjs",
+    "uninstall:agent": "node scripts/uninstall.mjs",
+    "prepare:dependencies": "node scripts/prepare-dependencies.mjs",
+    "build:studio": "node scripts/build-studio.mjs",
+    "test:studio": "node test/studio-browser.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "macos",
+    "computer-use",
+    "remote-control",
+    "desktop-automation",
+    "browser-automation",
+    "chatgpt",
+    "claude",
+    "codex",
+    "model-context-protocol"
+  ],
+  "author": "BusyBee3333",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "^2.0.4",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "node-pty": "1.1.0",
+    "playwright-core": "1.65.1",
+    "zod": "4.6.7"
+  },
+  "private": true,
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BusyBee3333/macbridge-mcp.git"
+  },
+  "homepage": "https://github.com/BusyBee3333/macbridge-mcp#readme",
+  "bugs": {
+    "url": "https://github.com/BusyBee3333/macbridge-mcp/issues"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}

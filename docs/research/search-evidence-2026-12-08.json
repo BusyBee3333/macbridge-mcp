@@ -1,0 +1,1855 @@
+{
+  "date": "2026-12-08",
+  "locale": "US English",
+  "methodology": "Single snapshot; suggestions and search results indicate phrasing and intent, not monthly search volume. Relevance scores are Google Suggest output, not volume or keyword difficulty.",
+  "runs": [
+    {
+      "actor": "apify/google-search-scraper",
+      "runId": "SzLeYFBiTvcbs4Xx8",
+      "datasetId": "dIbnhSANNcvRHnaWF"
+    },
+    {
+      "actor": "automation-lab/google-autocomplete-scraper",
+      "runId": "P4HDPEsSQF1AiSeW3",
+      "datasetId": "hboKj1Gdcauf0RDmV"
+    }
+  ],
+  "serp": [
+    {
+      "query": "\"MacBridge MCP\"",
+      "organicResults": [],
+      "relatedQueries": [],
+      "peopleAlsoAsk": []
+    },
+    {
+      "query": "chatgpt control mac",
+      "organicResults": [
+        {
+          "title": "Work with Apps on macOS | OpenAI Help Center",
+          "url": "https://help.openai.com/en/articles/10119604-work-with-apps-on-macos",
+          "position": 1
+        },
+        {
+          "title": "Computer Use | ChatGPT Learn",
+          "url": "https://learn.chatgpt.com/docs/computer-use",
+          "position": 2
+        },
+        {
+          "title": "Turn on ChatGPT on Mac",
+          "url": "https://support.apple.com/guide/mac-help/turn-on-chatgpt-mchlfc5cf131/mac",
+          "position": 3
+        },
+        {
+          "title": "If you're a Mac user, there's a new feature that you should ...",
+          "url": "https://www.facebook.com/newschannel5/posts/if-youre-a-mac-user-theres-a-new-feature-that-you-should-be-aware-of-openai-has/1553285976842504/",
+          "position": 4
+        },
+        {
+          "title": "New ChatGPT 'Work with Apps' feature for MacOS Desktop",
+          "url": "https://www.reddit.com/r/singularity/comments/1grc6h7/new_chatgpt_work_with_apps_feature_for_macos/",
+          "position": 5
+        },
+        {
+          "title": "ChatGPT desktop app",
+          "url": "https://learn.chatgpt.com/docs/app",
+          "position": 6
+        }
+      ],
+      "relatedQueries": [
+        "Chatgpt control mac free",
+        "Chatgpt control mac download",
+        "ChatGPT Work with Apps",
+        "ChatGPT app Mac Intel",
+        "Download ChatGPT for Mac",
+        "ChatGPT Work macOS",
+        "Download ChatGPT for MacBook Air",
+        "ChatGPT shortcut Mac not working"
+      ],
+      "peopleAlsoAsk": [
+        "How do I let ChatGPT control my Mac?",
+        "What are the 5 things you should never tell ChatGPT?",
+        "What is Ctrl+L for Mac?",
+        "Can I run ChatGPT on my Mac?"
+      ]
+    },
+    {
+      "query": "macos computer use mcp",
+      "organicResults": [
+        {
+          "title": "CursorTouch/MacOS-MCP: MCP server for computer use ...",
+          "url": "https://github.com/CursorTouch/MacOS-MCP",
+          "position": 1
+        },
+        {
+          "title": "Zooeyii/macos-computer-use-mcp",
+          "url": "https://github.com/Zooeyii/macos-computer-use-mcp",
+          "position": 2
+        },
+        {
+          "title": "MCP Server Macos Use: Tools, Setup & Config",
+          "url": "https://mcp.so/servers/mcp-server-macos-use",
+          "position": 3
+        },
+        {
+          "title": "Best Computer Use MCP Servers in 2026: Let AI Agents ...",
+          "url": "https://pinggy.io/blog/best_computer_use_mcp_servers/",
+          "position": 4
+        },
+        {
+          "title": "Let Claude use your computer from the CLI - Claude Code Docs",
+          "url": "https://code.claude.com/docs/en/computer-use",
+          "position": 5
+        },
+        {
+          "title": "Best Computer Use MCP Servers in 2026: 8 Options ...",
+          "url": "https://www.simular.ai/alternatives/best-computer-use-mcp-servers",
+          "position": 6
+        },
+        {
+          "title": "macos-computer-use-mcp by Zooeyii - Servers",
+          "url": "https://glama.ai/mcp/servers/m9a8zeqn7x",
+          "position": 7
+        },
+        {
+          "title": "mcp-server-macos-use - mediar-ai",
+          "url": "https://github.com/mediar-ai/mcp-server-macos-use",
+          "position": 8
+        },
+        {
+          "title": "Open Computer Use",
+          "url": "https://mcpservers.org/servers/ifuryst/open-codex-computer-use",
+          "position": 9
+        }
+      ],
+      "relatedQueries": [
+        "macOS MCP Claude",
+        "MCP Computer",
+        "Computer control MCP",
+        "Cursortouch MacOS MCP",
+        "macOS MCP client",
+        "Macos accessibility mcp",
+        "macOS tools MCP server",
+        "Macos screenshot mcp"
+      ],
+      "peopleAlsoAsk": [
+        "Can I use MCP on my Mac?",
+        "Is MCP obsolete now?",
+        "Does Apple use MCP?",
+        "Is MCP still relevant in 2026?"
+      ]
+    },
+    {
+      "query": "remote desktop mcp server",
+      "organicResults": [
+        {
+          "title": "A Deep Dive into Bary Huang's VNC Remote Control MCP ...",
+          "url": "https://skywork.ai/skypage/en/macos-ai-vnc-remote-control/1978351845633597440",
+          "position": 1
+        },
+        {
+          "title": "Using an MC to remotely power-on and log into a desktop.",
+          "url": "https://www.reddit.com/r/microcontrollers/comments/1hviykk/using_an_mc_to_remotely_poweron_and_log_into_a/",
+          "position": 2
+        },
+        {
+          "title": "Is this a real use case for a Claude Desktop 'MCP', or did I ...",
+          "url": "https://www.reddit.com/r/ClaudeAI/comments/1lyc0nb/is_this_a_real_use_case_for_a_claude_desktop_mcp/",
+          "position": 3
+        },
+        {
+          "title": "NoMachine: Remote Desktop and Remote Access for Everybody",
+          "url": "https://www.nomachine.com/",
+          "position": 4
+        },
+        {
+          "title": "I built an MCP server that lets one web AI agent work across ...",
+          "url": "https://www.reddit.com/r/mcp/comments/1y1shon/i_built_an_mcp_server_that_lets_one_web_ai_agent/",
+          "position": 5
+        },
+        {
+          "title": "Claude MCP Setup: Connect MCP Servers to Desktop & ...",
+          "url": "https://decodo.com/blog/claude-mcp-setup",
+          "position": 6
+        },
+        {
+          "title": "Postman の Remote MCP Server をClaude Desktop に ...",
+          "url": "https://zenn.dev/kameoncloud/articles/91cd94a1f1dea5",
+          "position": 7
+        },
+        {
+          "title": "I built a remote MCP server that gives Claude and ...",
+          "url": "https://www.reddit.com/r/mcp/comments/1xn55y8/i_built_a_remote_mcp_server_that_gives_claude_and/",
+          "position": 8
+        },
+        {
+          "title": "bbt567/remote-ssh-mcp: Generic MCP server for ...",
+          "url": "https://github.com/bbt567/remote-ssh-mcp",
+          "position": 9
+        }
+      ],
+      "relatedQueries": [],
+      "peopleAlsoAsk": []
+    },
+    {
+      "query": "mac mcp server",
+      "organicResults": [
+        {
+          "title": "Does a simple MCP setup for Mac exist that isn't OpenClaw?",
+          "url": "https://www.reddit.com/r/ClaudeHomies/comments/1rvp8g5/does_a_simple_mcp_setup_for_mac_exist_that_isnt/",
+          "position": 1
+        },
+        {
+          "title": "Apple Mail MCP Server",
+          "url": "https://lobehub.com/it/mcp/dastrobu-apple-mail-mcp",
+          "position": 2
+        },
+        {
+          "title": "nickbeentjes/mac-audio-router-mcp: MCP server for ...",
+          "url": "https://github.com/nickbeentjes/mac-audio-router-mcp",
+          "position": 3
+        },
+        {
+          "title": "NoMac App Store MCP server: install and tools",
+          "url": "https://ai-powered.com/mcp/nomac-app-store",
+          "position": 4
+        },
+        {
+          "title": "MacProof - MCP Server",
+          "url": "https://www.stork.ai/mcp/com-macproof-macproof",
+          "position": 5
+        },
+        {
+          "title": "Install on macOS - GroupDocs",
+          "url": "https://docs.groupdocs.com/comparison/net/mcp/macos-installation/",
+          "position": 6
+        },
+        {
+          "title": "Apple Adds an Official MCP Server for Testing Sites in Safari",
+          "url": "https://thatappleguide.com/articles/apple-adds-an-official-mcp-server-for-testing-sites-in-safari",
+          "position": 7
+        }
+      ],
+      "relatedQueries": [],
+      "peopleAlsoAsk": []
+    },
+    {
+      "query": "claude control mac",
+      "organicResults": [
+        {
+          "title": "Control Your Mac With Hand Gestures Using Claude Code AI",
+          "url": "https://www.facebook.com/mohammed.shahin2/videos/asked-claude-code-to-let-me-control-my-mac-with-hand-gestures-just-for-fun-didnt/1137275778798296/",
+          "position": 1
+        },
+        {
+          "title": "Claude Code Can Now Take over Your Computer to ...",
+          "url": "https://ground.news/article/anthropic-is-giving-claude-the-ability-to-use-your-mac-for-you",
+          "position": 2
+        },
+        {
+          "title": "Claude Computer Use Can Control Your Computer Now",
+          "url": "https://www.youtube.com/watch?v=mlF6AcE1CBo",
+          "position": 3
+        },
+        {
+          "title": "This New Claude Feature Can Automate Basically ...",
+          "url": "https://tech.yahoo.com/ai/claude/articles/claude-feature-automate-basically-everything-183000645.html",
+          "position": 4
+        },
+        {
+          "title": "Anthropic's Claude can control your Mac by pretending it's ...",
+          "url": "https://forums.appleinsider.com/discussion/243802/anthropic-039-s-claude-can-control-your-mac-by-pretending-it-039-s-a-human-user",
+          "position": 5
+        },
+        {
+          "title": "Claude for Mac OS Reviews",
+          "url": "https://www.facebook.com/fb-answers/claude-for-mac-os-reviews/",
+          "position": 6
+        },
+        {
+          "title": "I Gave Claude Full Control of My Mac. Here Is What Happened.",
+          "url": "https://mohanadelhag.me/blog/claude-computer-use-review",
+          "position": 7
+        }
+      ],
+      "relatedQueries": [],
+      "peopleAlsoAsk": [
+        "Will Claude work on a Mac?",
+        "Is there a control panel for Mac?",
+        "How do I customize Control Center on my Mac?",
+        "Can I close my Mac while Claude is running?"
+      ]
+    },
+    {
+      "query": "codex remote mac",
+      "organicResults": [
+        {
+          "title": "Codex Mobile Not Connecting: Full Checklist (2026)",
+          "url": "https://macky.dev/blog/codex-mobile-not-connecting",
+          "position": 1
+        },
+        {
+          "title": "Remote controling a codex CLI instance on ...",
+          "url": "https://www.reddit.com/r/codex/comments/1th146c/remote_controling_a_codex_cli_instance_on_remote/",
+          "position": 2
+        },
+        {
+          "title": "Codex Relay - Remote Codex App - App Store - Apple",
+          "url": "https://apps.apple.com/mo/app/codex-relay-remote-codex-app/id6764463488?l=en-GB",
+          "position": 3
+        },
+        {
+          "title": "Codex Desktop omits user messages sent from iOS ...",
+          "url": "https://github.com/openai/codex/issues/33857",
+          "position": 4
+        },
+        {
+          "title": "OpenAI's Codex Can Now Use Your Mac Even When It's ...",
+          "url": "https://www.macrumors.com/2026/05/22/codex-use-mac-apps-when-locked/",
+          "position": 5
+        },
+        {
+          "title": "SSH remote projects and conversations missing in iOS ...",
+          "url": "https://github.com/openai/codex/issues/52575",
+          "position": 6
+        },
+        {
+          "title": "\"You can add a remote ssh connection in the Mac Codex ...",
+          "url": "https://x.com/diegocabezas01/status/2057585033087455655",
+          "position": 7
+        }
+      ],
+      "relatedQueries": [
+        "Openai codex remote mac",
+        "Codex Mac mini",
+        "Codex download",
+        "MacBook Air"
+      ],
+      "peopleAlsoAsk": []
+    },
+    {
+      "query": "self hosted computer use mcp",
+      "organicResults": [
+        {
+          "title": "Wide-Moat/open-computer-use: ARCHIVED",
+          "url": "https://github.com/Wide-Moat/open-computer-use",
+          "position": 1
+        },
+        {
+          "title": "Built an open-source universal MCP server - one secure ...",
+          "url": "https://www.reddit.com/r/mcp/comments/1micnt5/built_an_opensource_universal_mcp_server_one/",
+          "position": 2
+        },
+        {
+          "title": "Best Computer Use MCP Servers in 2026: 8 Options ...",
+          "url": "https://www.simular.ai/alternatives/best-computer-use-mcp-servers",
+          "position": 3
+        },
+        {
+          "title": "Open Computer Use",
+          "url": "https://mcpservers.org/servers/ifuryst/open-codex-computer-use",
+          "position": 4
+        },
+        {
+          "title": "Best MCP Gateways for Self-Hosted Deployments 2026",
+          "url": "https://www.mintive.com/blog/mcp-gateways-self-hosted-deployments",
+          "position": 5
+        },
+        {
+          "title": "Self-hosted MCP server",
+          "url": "https://developers.dovetail.com/docs/mcp-self-hosted",
+          "position": 6
+        },
+        {
+          "title": "Best MCP Gateways for Self-Hosted Deployments (2026)",
+          "url": "https://obot.ai/blog/best-mcp-gateways-for-self-hosted-deployments-2026/",
+          "position": 7
+        },
+        {
+          "title": "Open-source Computer Use MCP for AI agents",
+          "url": "https://www.producthunt.com/products/open-computer-use",
+          "position": 8
+        }
+      ],
+      "relatedQueries": [
+        "Open-computer use MCP",
+        "Best computer use MCP",
+        "Computer use-MCP Windows",
+        "Codex Computer use MCP",
+        "OpenCode computer use plugin",
+        "Zavora ai computer use mcp",
+        "Computer use MCP Claude",
+        "Computer use GitHub"
+      ],
+      "peopleAlsoAsk": []
+    },
+    {
+      "query": "mcp server filesystem terminal browser",
+      "organicResults": [
+        {
+          "title": "MCP Servers tagged with frontend | Model Context Protocol ...",
+          "url": "https://mcpservers.com/tag/frontend",
+          "position": 1
+        },
+        {
+          "title": "A Docker MCP server that allows spawning Linux sandboxes + ...",
+          "url": "https://www.reddit.com/r/mcp/comments/1nkmc6b/a_docker_mcp_server_that_allows_spawning_linux/",
+          "position": 2
+        },
+        {
+          "title": "Run MCP Server for Local File Access",
+          "url": "https://www.linkedin.com/posts/mcp-tc_filesystem-mcp-server-activity-7526199842101010432-gChj",
+          "position": 3
+        },
+        {
+          "title": "Promptfoo MCP Server",
+          "url": "https://www.promptfoo.dev/docs/integrations/mcp-server/",
+          "position": 4
+        },
+        {
+          "title": "Filesystem Server: AI Agent File Access for VS 2022+",
+          "url": "https://mcpmarket.com/server/filesystem-server",
+          "position": 5
+        },
+        {
+          "title": "websearch-mcp-server by clint419",
+          "url": "https://glama.ai/mcp/servers/clint419/websearch-mcp-server",
+          "position": 6
+        },
+        {
+          "title": "mcp-use/mcp-file-manager: Browse and ...",
+          "url": "https://github.com/mcp-use/mcp-file-manager",
+          "position": 7
+        },
+        {
+          "title": "MCP Server - AntiBrow",
+          "url": "https://antibrow.com/docs/mcp",
+          "position": 8
+        },
+        {
+          "title": "Filesystem: Secure AI Agent File Access & Management",
+          "url": "https://mcpmarket.com/server/filesystem-31",
+          "position": 9
+        }
+      ],
+      "relatedQueries": [
+        "Mcp server filesystem terminal browser reddit",
+        "Mcp server filesystem terminal browser android",
+        "Mcp server filesystem terminal browser github"
+      ],
+      "peopleAlsoAsk": []
+    },
+    {
+      "query": "\"Engage MCP\"",
+      "organicResults": [
+        {
+          "title": "Marketo Engage MCP Server",
+          "url": "https://experienceleague.adobe.com/en/docs/marketo-developer/marketo/mcp-server",
+          "position": 1
+        },
+        {
+          "title": "Connecting to the Validity Engage MCP Connector",
+          "url": "https://mycommunity.validity.com/s/articles/Connecting-to-the-Validity-Engage-MCP-Connector",
+          "position": 2
+        },
+        {
+          "title": "messagemedia/sinch-engage-mcp-server: A Model ...",
+          "url": "https://github.com/messagemedia/sinch-engage-mcp-server",
+          "position": 3
+        },
+        {
+          "title": "Engage MCP Server | Umbraco in AI 19.latest (RC)",
+          "url": "https://docs.umbraco.com/umbraco-in-ai/19.latest/mcp/mcp-servers/engage-mcp",
+          "position": 4
+        },
+        {
+          "title": "Viva Engage MCP Server: AI Integration & Read-Only Data",
+          "url": "https://mcpmarket.com/server/viva-engage",
+          "position": 5
+        },
+        {
+          "title": "Engage MCP server for AI agents and assistants - Toolkits",
+          "url": "https://composio.dev/toolkits/engage",
+          "position": 6
+        },
+        {
+          "title": "Viva Engage MCP - Connectors",
+          "url": "https://learn.microsoft.com/en-us/connectors/engageremotemcp/",
+          "position": 7
+        },
+        {
+          "title": "Validity Engage Expands Email Intelligence Into Tools ...",
+          "url": "https://www.prnewswire.com/news-releases/validity-engage-expands-email-intelligence-into-tools-marketers-already-use-with-mcp-connector-302901906.html",
+          "position": 8
+        },
+        {
+          "title": "Salsa Engage MCP by usefulapi - MCP Connector",
+          "url": "https://glama.ai/mcp/connectors/io.usefulapi/salsa-engage",
+          "position": 9
+        }
+      ],
+      "relatedQueries": [
+        "Marketo MCP server",
+        "Adobe Marketo MCP",
+        "Marketo MCP use cases",
+        "Marketo Engage",
+        "Adobe MCP",
+        "Adobe Workfront MCP",
+        "Marketo Engage login",
+        "Adobe MCP server"
+      ],
+      "peopleAlsoAsk": []
+    }
+  ],
+  "autocomplete": [
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpherson",
+      "relevance": 1250,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcp server",
+      "relevance": 850,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpherson denver",
+      "relevance": 601,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcp client",
+      "relevance": 600,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcphee",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpherson uga",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpherson art",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcphail",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpeak",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcp claude",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpherson shooting",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcp inspector",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcpike",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcphillips",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "mac mcp",
+      "query": "mac mcp",
+      "suggestion": "mac mcp github",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.694Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp server",
+      "relevance": 1250,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp client",
+      "relevance": 601,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp claude",
+      "relevance": 600,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp manager",
+      "relevance": 561,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp github",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp inspector",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos mcp proxy",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "mcpelauncher macos",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "mcpe macos",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "mcp macos control",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "mcp2221a macos",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "mcp macos server disconnected",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos automator mcp",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "chatgpt macos mcp",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "macos mcp",
+      "query": "macos mcp",
+      "suggestion": "macos calendar mcp",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.861Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp claude",
+      "relevance": 701,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp server",
+      "relevance": 700,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp codex",
+      "relevance": 601,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp chatgpt",
+      "relevance": 600,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp github",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp windows",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp opencode",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp claude code",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp github copilot",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp linux",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp mac",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp server claude",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp reddit",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp macos",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "computer use mcp",
+      "query": "computer use mcp",
+      "suggestion": "computer use mcp anthropic",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:21.960Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "remote desktop mcp server",
+      "relevance": 601,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "remote desktop commander mcp",
+      "relevance": 600,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "remote desktop manager mcp",
+      "relevance": 562,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "windows remote desktop mcp",
+      "relevance": 561,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "remote desktop manager mcp server",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "chrome remote desktop mcp",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "remote desktop connection mcp",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "desktop controller mcp",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "claude desktop remote mcp server",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "claude desktop remote mcp",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "claude desktop remote mcp server config",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "claude desktop remote mcp config",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "claude desktop remote mcp oauth",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "chatgpt desktop remote mcp",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "remote desktop mcp",
+      "query": "remote desktop mcp",
+      "suggestion": "claude desktop remote mcp http",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.034Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control computer",
+      "relevance": 1250,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control browser",
+      "relevance": 1000,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control desktop",
+      "relevance": 851,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control chrome",
+      "relevance": 850,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control pc",
+      "relevance": 601,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control my computer",
+      "relevance": 600,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt controller",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control screen",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control other devices",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control iphone",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control your browser with chatgpt",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control blender",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control phone",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control panel",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "chatgpt control",
+      "query": "chatgpt control",
+      "suggestion": "chatgpt control mac",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.099Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude control macos",
+      "relevance": 601,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude control macbook",
+      "relevance": 600,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude control mac from iphone",
+      "relevance": 562,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude machine control",
+      "relevance": 561,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude control your mac",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude remote control mac",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude control my mac",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude code control mac",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude desktop control mac",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude remote control mac sleep",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude cowork mac control",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "can claude control mac",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude control your mac connector",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude computer control mac",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "claude control mac",
+      "query": "claude control mac",
+      "suggestion": "claude remote control macbook",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.183Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp server macos",
+      "relevance": 1250,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp server macos use",
+      "relevance": 601,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp server machine learning",
+      "relevance": 600,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp server mac mini",
+      "relevance": 561,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp server macbook",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp macos server disconnected",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp for mac",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp for macos",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp for machine learning",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp for macbook",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "mcp server osx",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "install mcp server mac",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "figma mcp server mac",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "claude mcp server mac",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "mcp server mac",
+      "query": "mcp server mac",
+      "suggestion": "github mcp server mac",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.263Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp server",
+      "relevance": 1251,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp gateway",
+      "relevance": 1250,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp registry",
+      "relevance": 601,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp server docker",
+      "relevance": 600,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp client",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "mcp manager self hosted",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp tools",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp web search",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp hub",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp server registry",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "self hosted mcp server reddit",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "gitlab self hosted mcp",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "sentry self hosted mcp",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "supabase self hosted mcp",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "self hosted mcp",
+      "query": "self hosted mcp",
+      "suggestion": "gitlab self hosted mcp server",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.344Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote control",
+      "relevance": 1250,
+      "position": 0,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote control cli",
+      "relevance": 602,
+      "position": 1,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote control from phone",
+      "relevance": 601,
+      "position": 2,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote control linux",
+      "relevance": 600,
+      "position": 3,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote session",
+      "relevance": 560,
+      "position": 4,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote not working",
+      "relevance": 559,
+      "position": 5,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote ssh",
+      "relevance": 558,
+      "position": 6,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote cli",
+      "relevance": 557,
+      "position": 7,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote access",
+      "relevance": 556,
+      "position": 8,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote connections",
+      "relevance": 555,
+      "position": 9,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote error loading messages",
+      "relevance": 554,
+      "position": 10,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote control command",
+      "relevance": 553,
+      "position": 11,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote-control pair",
+      "relevance": 552,
+      "position": 12,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote pairing",
+      "relevance": 551,
+      "position": 13,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    },
+    {
+      "keyword": "codex remote",
+      "query": "codex remote",
+      "suggestion": "codex remote-control start",
+      "relevance": 550,
+      "position": 14,
+      "country": "us",
+      "language": "en",
+      "scrapedAt": "2026-12-08T06:08:22.416Z"
+    }
+  ]
+}
